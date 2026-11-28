@@ -16,7 +16,7 @@ function App() {
         <Header />
       </div>
       <div>
-        <ul>
+        <ul className="lista-servicos">
           {servicos.map((servico) => (
             <li key={servico.id}>
               <ServiceCard

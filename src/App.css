@@ -1,0 +1,9 @@
+.lista-servicos {
+    list-style: none;
+    padding: 0 16px;
+    margin: 0 auto;
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }

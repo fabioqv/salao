@@ -12,8 +12,7 @@ function ServiceCard({ nome, preco, duracao }: ServiceCardProps) {
       <div className="servicecard">
         <h3 className="servicecard-nome"> {nome} </h3>
         <p className="servicecard-info">
-          {' '}
-          Valor: {preco} - Tempo: {duracao}{' '}
+                {preco} min · R$ {duracao}
         </p>
       </div>
 
