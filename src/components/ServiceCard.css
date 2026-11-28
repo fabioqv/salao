@@ -1,0 +1,16 @@
+.servicecard{
+  background-color: var(--cor-superficie);
+  padding: 16px;
+  border-radius: 12px;
+  border-left: 4px solid var(--cor-destaque);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.servicecard-nome{
+  margin: 0 0 4px 0;
+}
+
+.servicecard-info{
+  margin: 0;
+  font-size: 0.9rem;
+}
