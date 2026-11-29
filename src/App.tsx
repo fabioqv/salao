@@ -1,5 +1,6 @@
 import './App.css';
 import Header from './components/Header.tsx';
+import Hero from './components/Hero.tsx';
 import ServiceCard from './components/ServiceCard.tsx';
 
 const servicos = [
@@ -14,6 +15,9 @@ function App() {
     <>
       <div>
         <Header />
+      </div>
+      <div>
+        <Hero/>
       </div>
       <div>
         <ul className="lista-servicos">
